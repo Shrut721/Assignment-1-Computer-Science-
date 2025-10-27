@@ -1,0 +1,18 @@
+[
+  {
+    "timestamp": "2025-10-27T01:47:13.260135Z",
+    "type": "session_key_sent",
+    "from": "Jenny",
+    "to": "John",
+    "ciphertext": "OPwkZCbBjMhTqdN50xK6wol+xPt6KAs8w2Ce3G2XygPu7XN7bJTKOHP6JXzd0Nhce2/FjYYrWNqfla6RXRzcW1khsj6x4+5ngPwM8O2qQzB2cFkmx1PlYP0cibkWLhY3bOoCLRng3+1o9XNetQ7Hp+wWmdT1qwuCjoKH6wSSP+eA5lhF951f1YRNi37N9Ic957d9AaaSH74RGLjIXE4awjT9MVZ5yrAmtZENcprVveqfxb8oE/mt0leV4qDRhuNSJXQat7qVrneFtwYAOp2FzbqwNGXGmTs/QBFwy5vNAt1LsEI5+6FsZZl+bqMJXlloe/jNhQyfZ6lHbp9s+uiSTg==",
+    "plaintext": "<session key sent>"
+  },
+  {
+    "timestamp": "2025-10-27T01:47:22.032184Z",
+    "type": "message_sent",
+    "from": "Jenny",
+    "to": "John",
+    "ciphertext": "xUUI88rL3aDjQkSOZ6u6Ab4NIhcwBe3zgOdYBa4llis=",
+    "plaintext": "Hiii"
+  }
+]
